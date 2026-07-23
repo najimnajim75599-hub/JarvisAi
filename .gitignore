@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.log
+android-sdk/
+flutter-sdk/
+jdk/
